@@ -25,3 +25,6 @@ Thumbs.db
 
 # Local example sources that must not be published
 examples/*/src/local/
+
+# Reversible local repository-move backup
+.framework-recomposition-backup/
